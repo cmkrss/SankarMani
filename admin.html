@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admin Schedule View - Advocate R. Sankaramanikandan">
+    <title>Schedule View - Admin - Advocate R. Sankaramanikandan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="images/logos/kerala-govt-logo.png" alt="Kerala Government Logo" id="keralaLogo">
+                <img src="images/logos/advocate-logo.png" alt="Advocate Logo" id="advocateLogo">
+            </div>
+            <div class="header-info">
+                <h1>Advocate R. Sankaramanikandan</h1>
+                <p>Jadayu Chamber</p>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span>☰</span>
+            </button>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="schedule.html">Schedule Meeting</a></li>
+                    <li><a href="services.html">Request Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="admin.html" class="active">Schedule</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Login Section -->
+    <div id="loginSection" style="display: none;">
+        <div class="container">
+            <div class="login-container">
+                <h2>Admin Login</h2>
+                <p style="text-align: center; color: var(--text-light); margin-bottom: 1.5rem;">
+                    Enter password to view appointment schedule
+                </p>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="adminPassword">Password</label>
+                        <input type="password" id="adminPassword" name="adminPassword" required placeholder="Enter password">
+                    </div>
+                    <button type="submit" class="btn btn-full">Login</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Schedule Section -->
+    <div id="scheduleSection" style="display: none;">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+                <h2 class="section-title" style="margin: 0;">Upcoming Appointments</h2>
+                <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+            </div>
+
+            <!-- Filter Section -->
+            <div class="card" style="margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 1rem;">Filter Appointments</h3>
+                <form id="filterForm" style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: flex-end;">
+                    <div class="form-group" style="flex: 1; min-width: 150px;">
+                        <label for="filterDateFrom">From Date</label>
+                        <input type="date" id="filterDateFrom" name="filterDateFrom">
+                    </div>
+                    <div class="form-group" style="flex: 1; min-width: 150px;">
+                        <label for="filterDateTo">To Date</label>
+                        <input type="date" id="filterDateTo" name="filterDateTo">
+                    </div>
+                    <div style="display: flex; gap: 0.5rem;">
+                        <button type="submit" class="btn">Filter</button>
+                        <button type="button" id="resetFilter" class="btn btn-secondary">Reset</button>
+                    </div>
+                </form>
+                <p style="margin-top: 1rem; color: var(--text-light); font-size: 0.9rem;">
+                    Total Appointments: <strong id="appointmentCount">0</strong>
+                </p>
+            </div>
+
+            <!-- Appointments List -->
+            <div id="appointmentsContainer">
+                <!-- Appointments will be loaded here -->
+            </div>
+
+            <div class="card" style="margin-top: 2rem;">
+                <h3>Instructions</h3>
+                <ul style="padding-left: 1.5rem; line-height: 1.8; margin-top: 1rem;">
+                    <li>Click on any appointment to view full details including contact number and reason for visit</li>
+                    <li>Use the filter to view appointments within a specific date range</li>
+                    <li>All appointments are sorted by date and time</li>
+                    <li>Past appointments are shown in a different style</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p><strong>Advocate R. Sankaramanikandan</strong></p>
+            <p>Jadayu Chamber</p>
+            <p><a href="contact.html">Contact Us</a> | <a href="schedule.html">Schedule Meeting</a></p>
+            <p>&copy; 2024 Jadayu Chamber. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

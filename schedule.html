@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Schedule a one-on-one meeting with Advocate R. Sankaramanikandan">
+    <title>Schedule Meeting - Advocate R. Sankaramanikandan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="images/logos/kerala-govt-logo.png" alt="Kerala Government Logo" id="keralaLogo">
+                <img src="images/logos/advocate-logo.png" alt="Advocate Logo" id="advocateLogo">
+            </div>
+            <div class="header-info">
+                <h1>Advocate R. Sankaramanikandan</h1>
+                <p>Jadayu Chamber</p>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span>☰</span>
+            </button>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="schedule.html" class="active">Schedule Meeting</a></li>
+                    <li><a href="services.html">Request Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="admin.html">Schedule</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <h2 class="section-title">Schedule One-to-One Meeting</h2>
+        
+        <div class="card">
+            <p style="margin-bottom: 1.5rem; color: var(--text-light);">
+                Please fill out the form below to schedule your appointment. Select your preferred date and time from the available slots.
+            </p>
+            <p style="margin-bottom: 1.5rem; color: var(--accent-gold); font-weight: 500;">
+                💡 Remember: Free consultation available every Saturday at 5:00 PM
+            </p>
+
+            <form id="appointmentForm">
+                <div class="form-group">
+                    <label for="visitorName">Visitor Name <span style="color: var(--error-red);">*</span></label>
+                    <input type="text" id="visitorName" name="visitorName" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="contactNumber">Contact Number <span style="color: var(--error-red);">*</span></label>
+                    <input type="tel" id="contactNumber" name="contactNumber" required placeholder="10-digit phone number" pattern="[0-9]{10}" maxlength="10">
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Reason for Visiting <span style="color: var(--error-red);">*</span></label>
+                    <textarea id="reason" name="reason" required placeholder="Please describe the reason for your visit"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="appointmentDate">Select Date <span style="color: var(--error-red);">*</span></label>
+                    <input type="date" id="appointmentDate" name="appointmentDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Select Time Slot <span style="color: var(--error-red);">*</span></label>
+                    <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 0.5rem;">
+                        Available time slots will appear after you select a date. Booked slots are disabled.
+                    </p>
+                    <div id="timeSlots" class="time-slots">
+                        <p style="color: var(--text-light);">Please select a date first to view available time slots.</p>
+                    </div>
+                    <input type="hidden" id="appointmentTime" name="appointmentTime" required>
+                </div>
+
+                <button type="submit" class="btn btn-full">Book Appointment</button>
+            </form>
+        </div>
+
+        <div class="card" style="margin-top: 2rem;">
+            <h3>Important Information</h3>
+            <ul style="padding-left: 1.5rem; line-height: 1.8;">
+                <li>Working hours: Monday to Friday, 9:00 AM - 6:00 PM</li>
+                <li>Time slots are 30 minutes apart</li>
+                <li>Free consultation on Saturdays at 5:00 PM</li>
+                <li>No appointments available on Sundays</li>
+                <li>Please arrive on time for your appointment</li>
+                <li>If you need to cancel, please contact us at least 24 hours in advance</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p><strong>Advocate R. Sankaramanikandan</strong></p>
+            <p>Jadayu Chamber</p>
+            <p><a href="contact.html">Contact Us</a> | <a href="schedule.html">Schedule Meeting</a></p>
+            <p>&copy; 2024 Jadayu Chamber. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/appointments.js"></script>
+</body>
+</html>

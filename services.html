@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Request legal services from Advocate R. Sankaramanikandan">
+    <title>Request Services - Advocate R. Sankaramanikandan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="images/logos/kerala-govt-logo.png" alt="Kerala Government Logo" id="keralaLogo">
+                <img src="images/logos/advocate-logo.png" alt="Advocate Logo" id="advocateLogo">
+            </div>
+            <div class="header-info">
+                <h1>Advocate R. Sankaramanikandan</h1>
+                <p>Jadayu Chamber</p>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span>☰</span>
+            </button>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="schedule.html">Schedule Meeting</a></li>
+                    <li><a href="services.html" class="active">Request Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="admin.html">Schedule</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+        <h2 class="section-title">Request Services</h2>
+        
+        <div class="card">
+            <p style="margin-bottom: 1.5rem; color: var(--text-light);">
+                Please fill out the form below to request our services. We will get back to you as soon as possible.
+            </p>
+
+            <form id="serviceForm">
+                <div class="form-group">
+                    <label>Service Type <span style="color: var(--error-red);">*</span></label>
+                    <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 1rem;">
+                        Select the service(s) you require. You can select multiple services.
+                    </p>
+                    <div class="checkbox-group">
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="taxPayment" name="serviceType" value="Tax Payment Assistance">
+                            <label for="taxPayment">Tax Payment Assistance</label>
+                        </div>
+                        <div class="checkbox-option">
+                            <input type="checkbox" id="documentCorrection" name="serviceType" value="Document Correction">
+                            <label for="documentCorrection">Document Correction</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="clientName">Your Name <span style="color: var(--error-red);">*</span></label>
+                    <input type="text" id="clientName" name="clientName" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="clientPhone">Contact Number <span style="color: var(--error-red);">*</span></label>
+                    <input type="tel" id="clientPhone" name="clientPhone" required placeholder="10-digit phone number" pattern="[0-9]{10}" maxlength="10">
+                </div>
+
+                <div class="form-group">
+                    <label for="serviceDescription">Service Description <span style="color: var(--error-red);">*</span></label>
+                    <textarea id="serviceDescription" name="serviceDescription" required placeholder="Please provide details about the service you need"></textarea>
+                    <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 0.5rem;">
+                        Include any relevant information, deadlines, or special requirements.
+                    </p>
+                </div>
+
+                <button type="submit" class="btn btn-full">Submit Service Request</button>
+            </form>
+        </div>
+
+        <div class="card" style="margin-top: 2rem;">
+            <h3>Available Services</h3>
+            <div style="margin-top: 1rem;">
+                <h4 style="color: var(--primary-blue); margin-bottom: 0.5rem;">Tax Payment Assistance</h4>
+                <p style="margin-bottom: 1rem; color: var(--text-light);">
+                    Expert guidance and assistance with various tax payment procedures including income tax, property tax, and other government taxes. We help ensure compliance and timely payments.
+                </p>
+                
+                <h4 style="color: var(--primary-blue); margin-bottom: 0.5rem;">Document Correction</h4>
+                <p style="margin-bottom: 1rem; color: var(--text-light);">
+                    Professional assistance with correcting legal documents, certificates, and official papers. We ensure proper documentation and guide you through the correction process.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p><strong>Advocate R. Sankaramanikandan</strong></p>
+            <p>Jadayu Chamber</p>
+            <p><a href="contact.html">Contact Us</a> | <a href="schedule.html">Schedule Meeting</a></p>
+            <p>&copy; 2024 Jadayu Chamber. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/services.js"></script>
+</body>
+</html>
